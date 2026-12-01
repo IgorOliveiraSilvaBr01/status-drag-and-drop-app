@@ -1,0 +1,29 @@
+.quadro-container {
+  display: flex;
+  gap: 20px;
+  width: 100vw;
+  max-width: 800px;
+}
+
+.coluna {
+  background: #48d7ff;
+  border-radius: 10px;
+  width: 50vw;
+  padding: 15px;
+  min-height: 400px;
+}
+
+.coluna h2{
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: #120aff;
+}
+
+.cartao {
+  background: #ffffff;
+  border-radius: 4px;
+  padding: 15px;
+  margin-bottom: 10px;
+  box-shadow: 5px 5px 12px rgba(63, 63, 63, 0.5);
+  cursor: grab;
+}
